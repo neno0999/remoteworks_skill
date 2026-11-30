@@ -2,7 +2,7 @@
   "meta": {
     "schema_version": "1.0",
     "name": "Remote Works platforms",
-    "count": 134,
+    "count": 136,
     "source": "https://wasian.my.id/remoteworks",
     "json_url": "https://wasian.my.id/remoteworks/platforms.json",
     "license": "CC BY 4.0",
@@ -3072,6 +3072,51 @@
       "model": "Direct company hiring, remote-first with a fully remote hiring process",
       "fee": "0% — direct employment, no platform fee",
       "best_fit": "Developers and technical support talent. Most openings are engineering, non-engineering roles are fewer"
+    },
+    {
+      "id": "lokerwfh",
+      "name": "LokerWFH.id",
+      "type": "job_board",
+      "category": "Regional - Indonesia & Asia",
+      "link": "https://lokerwfh.id",
+      "domain": "lokerwfh.id",
+      "icon": null,
+      "affiliate": false,
+      "indonesia_focus": false,
+      "vetted": false,
+      "skills": [
+        "design",
+        "writing",
+        "marketing",
+        "va_admin",
+        "customer_support"
+      ],
+      "work_type": "Curated remote & WFH job listings, Indonesia and international",
+      "skills_text": "Admin, Customer service, Content, Marketing, Design, Tech",
+      "model": "Curated listing hub since 2019, apply directly to the employer. Also shared via Telegram, TikTok and Threads (@lokerwfh.id)",
+      "fee": "0% — direct application",
+      "best_fit": "Indonesian job seekers looking for WFH roles. Verify each employer and never pay upfront fees"
+    },
+    {
+      "id": "hiringcafe",
+      "name": "HiringCafe",
+      "type": "job_board",
+      "category": "General Job Board",
+      "link": "https://hiring.cafe",
+      "domain": "hiring.cafe",
+      "icon": null,
+      "affiliate": false,
+      "indonesia_focus": false,
+      "vetted": false,
+      "skills": [
+        "marketing",
+        "finance"
+      ],
+      "work_type": "Job search engine pulling listings straight from company career pages, with a remote filter",
+      "skills_text": "All fields (tech, ops, marketing, finance, healthcare and more)",
+      "model": "AI-filtered aggregator that removes ghost jobs and scams, no account needed to search",
+      "fee": "0% — free for job seekers, apply on the company site",
+      "best_fit": "Job seekers tired of stale or duplicate postings on big job boards"
     }
   ]
 }
